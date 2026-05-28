@@ -1,0 +1,7 @@
+interface:
+  display_name: "README Proof"
+  short_description: "Verify README links, paths, and quick-start commands before publishing."
+  default_prompt: "Use $readme-proof to audit this repo's README for stale links, missing files, and broken quick-start commands, then propose minimal fixes."
+
+policy:
+  allow_implicit_invocation: true
